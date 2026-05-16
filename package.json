@@ -1,0 +1,25 @@
+{
+  "name": "n8n-nodes-meshterm",
+  "version": "0.1.0",
+  "description": "n8n community node for meshterm agent communication",
+  "keywords": ["n8n-community-node-package", "meshterm", "agents", "mesh"],
+  "license": "MIT",
+  "main": "dist/nodes/Meshterm/Meshterm.node.js",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "files": ["dist"],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": ["dist/credentials/MeshtermApi.credentials.js"],
+    "nodes": [
+      "dist/nodes/Meshterm/Meshterm.node.js",
+      "dist/nodes/Meshterm/MeshtermTrigger.node.js"
+    ]
+  },
+  "devDependencies": {
+    "n8n-workflow": "^1.0.0",
+    "typescript": "^5.0.0"
+  }
+}
